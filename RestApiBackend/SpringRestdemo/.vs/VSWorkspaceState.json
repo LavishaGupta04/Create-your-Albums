@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\.mvn",
+    "\\src",
+    "\\src\\main",
+    "\\src\\main\\java",
+    "\\src\\main\\java\\org",
+    "\\src\\main\\java\\org\\studyeasy",
+    "\\src\\main\\java\\org\\studyeasy\\SpringRestdemo"
+  ],
+  "SelectedNode": "\\src\\main\\java\\org\\studyeasy\\SpringRestdemo\\SpringRestdemoApplication.java",
+  "PreviewInSolutionExplorer": false
+}
